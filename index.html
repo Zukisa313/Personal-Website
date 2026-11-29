@@ -615,6 +615,62 @@
 
     <div class="projects-grid stagger">
 
+      <!-- 0: Skin Condition Classifier (MedSigLIP) -->
+      <!-- REPLACE the two links below with your Hugging Face Space URL -->
+      <article class="project-card reveal">
+        <a class="project-img-wrap"
+           href="https://huggingface.co/spaces/ZukisaMkhize/SkinVision"
+           target="_blank" rel="noopener">
+          <svg viewBox="0 0 480 270" xmlns="http://www.w3.org/2000/svg">
+            <rect width="480" height="270" fill="#0e0e10"/>
+            <!-- phone -->
+            <rect x="58" y="34" width="122" height="196" rx="14" fill="#1e1e24" stroke="#c8501a" stroke-width="2"/>
+            <rect x="68" y="50" width="102" height="150" rx="4" fill="#5a3a2a"/>
+            <!-- lesion on skin -->
+            <ellipse cx="119" cy="122" rx="26" ry="20" fill="#3a2016" opacity="0.9"/>
+            <ellipse cx="114" cy="118" rx="12" ry="9" fill="#2a140e"/>
+            <circle cx="132" cy="130" r="4" fill="#2a140e" opacity="0.8"/>
+            <!-- scan frame corners -->
+            <path d="M84 92v-10h12 M154 92v-10h-12 M84 152v10h12 M154 152v10h-12" stroke="#f5f2ec" stroke-width="2" fill="none" opacity="0.85"/>
+            <line x1="84" y1="110" x2="154" y2="110" stroke="#c8501a" stroke-width="1.5" opacity="0.8"/>
+            <circle cx="119" cy="215" r="6" fill="none" stroke="#7a7068" stroke-width="1.5"/>
+            <!-- pipeline arrow -->
+            <path d="M196 132h40M236 132l-7-5M236 132l-7 5" stroke="#f5f2ec" stroke-width="1.5" fill="none" opacity="0.45" stroke-linecap="round"/>
+            <text x="216" y="120" text-anchor="middle" font-size="8" fill="#7a7068" font-family="monospace">MedSigLIP</text>
+            <!-- top-3 probability bars -->
+            <text x="256" y="78"  font-size="9" fill="#f5f2ec" font-family="monospace" opacity="0.85">eczema</text>
+            <rect x="256" y="84"  width="170" height="12" rx="3" fill="rgba(245,242,236,0.08)"/>
+            <rect x="256" y="84"  width="118" height="12" rx="3" fill="#c8501a"/>
+            <text x="432" y="94"  font-size="9" fill="#c8501a" font-family="monospace" font-weight="bold">0.69</text>
+            <text x="256" y="122" font-size="9" fill="#f5f2ec" font-family="monospace" opacity="0.6">contact derm.</text>
+            <rect x="256" y="128" width="170" height="12" rx="3" fill="rgba(245,242,236,0.08)"/>
+            <rect x="256" y="128" width="34"  height="12" rx="3" fill="#1a6bc8" opacity="0.85"/>
+            <text x="432" y="138" font-size="9" fill="#1a6bc8" font-family="monospace">0.20</text>
+            <text x="256" y="166" font-size="9" fill="#f5f2ec" font-family="monospace" opacity="0.6">fungal</text>
+            <rect x="256" y="172" width="170" height="12" rx="3" fill="rgba(245,242,236,0.08)"/>
+            <rect x="256" y="172" width="12"  height="12" rx="3" fill="#1a6bc8" opacity="0.6"/>
+            <text x="432" y="182" font-size="9" fill="#1a6bc8" font-family="monospace">0.07</text>
+            <text x="256" y="208" font-size="8" fill="#7a7068" font-family="monospace">SVM cross-check: agrees ✓</text>
+            <text x="240" y="252" text-anchor="middle" font-size="11" fill="#7a7068" font-family="monospace" letter-spacing="2">SKIN CONDITION AI</text>
+          </svg>
+          <div class="project-overlay">
+            <div class="overlay-icon">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M10 4l6 6-6 6" stroke="#f5f2ec" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="overlay-text">Try the Live Demo</span>
+          </div>
+        </a>
+        <div class="project-body">
+          <div class="project-tag">Medical AI · Computer Vision</div>
+          <div class="project-name">Skin Condition Classifier for Skin of Colour</div>
+          <p class="project-desc">Research prototype that suggests the most likely of 11 skin conditions from a phone photo. MedSigLIP embeddings with an MLP and SVM cross-check, trained with patient-level splits; about 82% test accuracy, reported per skin tone. Live on Hugging Face.</p>
+          <a class="project-link" href="https://huggingface.co/spaces/ZukisaMkhize/SkinVision" target="_blank" rel="noopener">
+            Live Demo
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </article>
+
       <!-- 1: Laptop Pricing -->
       <article class="project-card reveal">
         <a class="project-img-wrap"
